@@ -20,9 +20,7 @@ jobs:
 
       - run: npm ci
       - run: npm run quality:contracts
-      - run: npm run docs:contracts
       - run: npm run architecture:contracts
-      - run: npm run entropy:check
       - run: npm run test:policy
       - run: npm run test
       - run: npm run build

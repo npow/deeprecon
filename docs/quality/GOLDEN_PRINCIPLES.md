@@ -12,6 +12,4 @@ Owner: Platform
 - Favor fast, repeatable, automated checks over manual review.
 
 ## Garbage Collection Loop
-- Run `npm run entropy:check` before merge windows.
-- Run scheduled cleanup scan weekly via workflow.
-- Track and burn down TODO/FIXME debt from script output.
+- Track and burn down TODO/FIXME debt during routine reviews.

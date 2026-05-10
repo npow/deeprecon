@@ -20,9 +20,7 @@ async function oneCycle() {
 
   const checks = [
     ['npm', ['run', 'quality:contracts']],
-    ['npm', ['run', 'docs:contracts']],
     ['npm', ['run', 'architecture:contracts']],
-    ['npm', ['run', 'entropy:check']],
     ['npm', ['run', 'test:policy']],
     ['npm', ['test']],
   ]

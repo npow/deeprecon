@@ -13,7 +13,7 @@ Classify script entrypoints by operational role so one-off tooling does not mix 
 - `scripts/scan-telemetry-report.mjs`: scan telemetry reporting.
 - `scripts/fixup-maps.mjs`: post-merge/map integrity normalization.
 - `scripts/populate-bfs.mjs`, `scripts/enrich-loop.mjs`, `scripts/enrich-agents.mjs`, `scripts/enrich-v4.mjs`: map enrichment population flows.
-- `scripts/quality-contract-check.mjs`, `scripts/docs-contract-check.mjs`, `scripts/architecture-contract-check.mjs`, `scripts/entropy-check.mjs`, `scripts/browser-smoke.mjs`: CI/quality gates.
+- `scripts/quality-contract-check.mjs`, `scripts/architecture-contract-check.mjs`, `scripts/browser-smoke.mjs`: CI/quality gates.
 
 ## Structured maintenance (keep, infrequent)
 - `scripts/migrations/`: one-time or low-frequency data migrations/backfills.

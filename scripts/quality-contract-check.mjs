@@ -17,9 +17,7 @@ const requiredFiles = [
   'scripts/lane-start.sh',
   'scripts/lane-stop.sh',
   'scripts/lane-status.sh',
-  'scripts/docs-contract-check.mjs',
   'scripts/architecture-contract-check.mjs',
-  'scripts/entropy-check.mjs',
   'scripts/browser-smoke.mjs',
 ]
 

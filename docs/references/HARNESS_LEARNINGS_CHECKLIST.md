@@ -14,7 +14,6 @@ Applied:
 Applied:
 - Root docs index and section indexes: `docs/INDEX.md`, `docs/*/INDEX.md`.
 - Core canonical docs: `docs/DESIGN.md`, `docs/FRONTEND.md`, `docs/PLANS.md`, `docs/PRODUCT_SENSE.md`, `docs/QUALITY_SCORE.md`, `docs/RELIABILITY.md`, `docs/SECURITY.md`.
-- Contract enforcement: `scripts/docs-contract-check.mjs`.
 
 ## 3) Encode architecture as rigid, explicit constraints
 Applied:
@@ -52,13 +51,11 @@ Applied:
 ## 9) Make quality checks mechanical and non-optional
 Applied:
 - Quality workflow: `.github/workflows/quality-gates.yml`.
-- Required checks: contracts + docs + architecture + entropy + policy + tests + build + browser smoke.
+- Required checks: contracts + architecture + policy + tests + build + browser smoke.
 
 ## 10) Treat entropy reduction as continuous garbage collection
 Applied:
 - Golden principles: `docs/quality/GOLDEN_PRINCIPLES.md`.
-- Entropy scanner: `scripts/entropy-check.mjs`.
-- Scheduled cleanup workflow: `.github/workflows/repo-gc.yml`.
 
 ## 11) Convert human review insights into reusable mechanisms
 Applied:
