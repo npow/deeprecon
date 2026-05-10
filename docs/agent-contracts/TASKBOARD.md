@@ -1,6 +1,6 @@
 # Parallel Taskboard (Map Population Acceleration)
 
-Last reviewed: 2026-02-17
+Last reviewed: 2026-05-09
 Owner: Platform
 
 ## Lane A: Source Ingest

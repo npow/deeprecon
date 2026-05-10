@@ -1,6 +1,6 @@
 # Harness Learnings Checklist
 
-Last reviewed: 2026-02-17
+Last reviewed: 2026-05-09
 Owner: Platform
 
 This checklist maps each learning area in OpenAI's "Harness engineering" article (published May 16, 2025) to concrete repo controls.

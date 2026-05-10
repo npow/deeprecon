@@ -1,6 +1,6 @@
 # References Index
 
-Last reviewed: 2026-02-18
+Last reviewed: 2026-05-09
 Owner: Platform
 
 - `docs/references/HARNESS_LEARNINGS_CHECKLIST.md`: exhaustive learning-to-control mapping.

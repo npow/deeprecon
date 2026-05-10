@@ -1,6 +1,6 @@
 # Observability Alerts
 
-Last reviewed: 2026-03-05
+Last reviewed: 2026-05-09
 Owner: Platform
 
 ## Rules

@@ -1,6 +1,6 @@
 # Design Docs Index
 
-Last reviewed: 2026-02-17
+Last reviewed: 2026-05-09
 Owner: Platform
 
 - `ARCHITECTURE.md` (repo root): system boundaries and layering contracts.
