@@ -1,6 +1,6 @@
 # Product Strategy (Agent-Driven)
 
-Last reviewed: 2026-02-17
+Last reviewed: 2026-05-09
 Owner: Product
 
 ## North Star
