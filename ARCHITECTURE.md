@@ -28,8 +28,6 @@ Owner: Platform
 
 ## Enforced Gates
 - Contracts: `npm run quality:contracts`.
-- Docs contracts: `npm run docs:contracts`.
 - Architecture contracts: `npm run architecture:contracts`.
-- Entropy check: `npm run entropy:check`.
 - Policy tests: `npm run test:policy`.
 - Browser smoke: `npm run test:browser`.

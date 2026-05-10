@@ -200,9 +200,7 @@ src/
 
 ## Harness Enforcement
 
-- Docs contracts: `npm run docs:contracts`
 - Architecture contracts: `npm run architecture:contracts`
-- Entropy guard: `npm run entropy:check`
 - Browser smoke validation: `npm run test:browser`
 - Autonomous iteration loop: `npm run iterate:autonomous`
 
